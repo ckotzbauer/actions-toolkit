@@ -1,3 +1,14 @@
+## Version 0.58.4 (2026-12-02)
+
+### Dependency updates
+
+* [[`bf852cc4`](https://github.com/ckotzbauer&#x2F;actions-toolkit/commit/bf852cc4)] - **deps**: update zizmorcore&#x2F;zizmor-action action to v0.9.2 (#1939)
+* [[`d2b91c81`](https://github.com/ckotzbauer&#x2F;actions-toolkit/commit/d2b91c81)] - **deps**: update dependency sigstore&#x2F;cosign to v3.1.5 (#1940)
+* [[`d7889a11`](https://github.com/ckotzbauer&#x2F;actions-toolkit/commit/d7889a11)] - **deps**: update github&#x2F;codeql-action action to v4.39.5 (#1941)
+* [[`7f3dcddc`](https://github.com/ckotzbauer&#x2F;actions-toolkit/commit/7f3dcddc)] - **deps**: update sigstore&#x2F;cosign-installer action to v4.1.4 (#1942)
+* [[`d96b1c71`](https://github.com/ckotzbauer&#x2F;actions-toolkit/commit/d96b1c71)] - **deps**: update zizmorcore&#x2F;zizmor-action action to v0.9.1 (#1938)
+
+
 ## Version 0.58.3 (2026-11-24)
 
 ### Dependency updates
