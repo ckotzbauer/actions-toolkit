@@ -1,3 +1,14 @@
+## Version 0.58.5 (2026-12-22)
+
+### Dependency updates
+
+* [[`4acfad95`](https://github.com/ckotzbauer&#x2F;actions-toolkit/commit/4acfad95)] - **deps**: update dependency sigstore&#x2F;cosign to v3.1.7 (#1947)
+* [[`e9d8c42a`](https://github.com/ckotzbauer&#x2F;actions-toolkit/commit/e9d8c42a)] - **deps**: update dependency sigstore&#x2F;cosign to v3.1.6 (#1943)
+* [[`23c572ba`](https://github.com/ckotzbauer&#x2F;actions-toolkit/commit/23c572ba)] - **deps**: update softprops&#x2F;action-gh-release action to v3.0.6 (#1944)
+* [[`b937f6e2`](https://github.com/ckotzbauer&#x2F;actions-toolkit/commit/b937f6e2)] - **deps**: update actions&#x2F;setup-node action to v7.2.0 (#1945)
+* [[`5bef5c12`](https://github.com/ckotzbauer&#x2F;actions-toolkit/commit/5bef5c12)] - **deps**: update github&#x2F;codeql-action action to v4.39.7 (#1946)
+
+
 ## Version 0.58.4 (2026-12-02)
 
 ### Dependency updates
